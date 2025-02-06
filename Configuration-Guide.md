@@ -51,6 +51,7 @@ dashboards:
 ### 3. Widget Types
 
 #### Time Series Widget
+
 ```yaml
 widgets:
   - title: "CPU Usage"
@@ -65,6 +66,7 @@ widgets:
 ```
 
 #### Query Value Widget
+
 ```yaml
 widgets:
   - title: "Total Requests"
@@ -75,6 +77,7 @@ widgets:
 ```
 
 #### Heat Map Widget
+
 ```yaml
 widgets:
   - title: "Response Times"
@@ -100,12 +103,14 @@ layout:
 ## Environment Variables
 
 ### Required Variables
+
 ```bash
 DATADOG_API_KEY=your-api-key
 DATADOG_APP_KEY=your-application-key
 ```
 
 ### Optional Variables
+
 ```bash
 DATADOG_SITE=datadoghq.com  # Default site
 DATADOG_HOST=https://api.datadoghq.com  # API endpoint
@@ -114,6 +119,7 @@ DATADOG_HOST=https://api.datadoghq.com  # API endpoint
 ## Template Variables
 
 ### 1. Basic Templates
+
 ```yaml
 template_variables:
   - name: "env"
@@ -125,6 +131,7 @@ template_variables:
 ```
 
 ### 2. Advanced Templates
+
 ```yaml
 template_variables:
   - name: "datacenter"
@@ -139,11 +146,13 @@ template_variables:
 ## Query Configuration
 
 ### 1. Metric Queries
+
 ```yaml
 query: "avg:system.cpu.user{$env} by {host}"
 ```
 
 ### 2. Event Queries
+
 ```yaml
 events_query:
   q: "sources:nagios status:error"
@@ -151,6 +160,7 @@ events_query:
 ```
 
 ### 3. Log Queries
+
 ```yaml
 logs_query:
   query: "service:web-api status:error"
@@ -160,6 +170,7 @@ logs_query:
 ## Advanced Features
 
 ### 1. Dynamic Dashboards
+
 ```yaml
 dashboards:
   - name: "{{env}} Service Dashboard"
@@ -169,6 +180,7 @@ dashboards:
 ```
 
 ### 2. Conditional Widgets
+
 ```yaml
 widgets:
   - title: "Error Rate"
@@ -182,6 +194,7 @@ widgets:
 ```
 
 ### 3. Custom Links
+
 ```yaml
 widgets:
   - title: "Service Status"
@@ -193,18 +206,21 @@ widgets:
 ## Best Practices
 
 ### 1. Organization
+
 - Use meaningful dashboard and widget names
 - Group related metrics together
 - Use consistent naming conventions
 - Include descriptions
 
 ### 2. Performance
+
 - Limit the number of widgets per dashboard
 - Use efficient queries
 - Set appropriate refresh intervals
 - Consider time ranges
 
 ### 3. Maintenance
+
 - Use version control
 - Document changes
 - Test configurations
@@ -213,6 +229,7 @@ widgets:
 ## Examples
 
 ### 1. Basic Dashboard
+
 ```yaml
 dashboards:
   - name: "Basic System Monitoring"
@@ -227,6 +244,7 @@ dashboards:
 ```
 
 ### 2. Application Dashboard
+
 ```yaml
 dashboards:
   - name: "Web Application"
@@ -246,11 +264,13 @@ dashboards:
 ## Validation
 
 ### 1. Schema Validation
+
 ```bash
 datadog-dashboard-deploy --validate config.yaml
 ```
 
 ### 2. Dry Run
+
 ```bash
 datadog-dashboard-deploy --dry-run config.yaml
 ```
@@ -260,6 +280,7 @@ datadog-dashboard-deploy --dry-run config.yaml
 ### Common Issues
 
 1. **Invalid Configuration**
+
    ```yaml
    # Wrong
    widgets:
@@ -274,6 +295,7 @@ datadog-dashboard-deploy --dry-run config.yaml
    ```
 
 2. **Query Syntax**
+
    ```yaml
    # Wrong
    query: "avg:system.cpu.user{env:prod}}"  # Extra }
@@ -286,4 +308,4 @@ datadog-dashboard-deploy --dry-run config.yaml
 
 - [DataDog API Documentation](https://docs.datadoghq.com/api/)
 - [Dashboard JSON Schema](https://docs.datadoghq.com/dashboards/guide/dashboard-json-schema/)
-- [Query Guide](https://docs.datadoghq.com/dashboards/guide/query-guide/) 
+- [Query Guide](https://docs.datadoghq.com/dashboards/guide/query-guide/)

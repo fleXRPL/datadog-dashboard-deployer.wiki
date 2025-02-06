@@ -17,6 +17,7 @@ graph TD
 ## Core Components
 
 ### 1. Configuration Layer
+
 - **Location**: `config/dashboard_config.yaml`
 - **Purpose**: Defines dashboard configurations in a declarative YAML format
 - **Features**:
@@ -26,6 +27,7 @@ graph TD
   - Template variables
 
 ### 2. Core Engine (`src/datadog_dashboard_deployer/core.py`)
+
 - **Purpose**: Central orchestration of dashboard deployment
 - **Responsibilities**:
   - Configuration validation
@@ -35,6 +37,7 @@ graph TD
   - Templating processing
 
 ### 3. Configuration Parser (`src/datadog_dashboard_deployer/config.py`)
+
 - **Purpose**: YAML configuration parsing and validation
 - **Features**:
   - Schema validation
@@ -43,6 +46,7 @@ graph TD
   - Environment variable interpolation
 
 ### 4. DataDog API Client
+
 - **Implementation**: Uses `datadogpy` package
 - **Features**:
   - Authentication handling
@@ -52,6 +56,7 @@ graph TD
   - Response parsing
 
 ### 5. Utility Functions (`src/datadog_dashboard_deployer/utils.py`)
+
 - **Purpose**: Common helper functions
 - **Features**:
   - Logging
@@ -62,6 +67,7 @@ graph TD
 ## Deployment Flow
 
 1. **Configuration Loading**
+
    ```mermaid
    sequenceDiagram
        participant GH as GitHub Actions
@@ -144,4 +150,4 @@ graph TD
 3. **Monitoring**
    - Deployment metrics
    - Success/failure tracking
-   - Performance monitoring 
+   - Performance monitoring

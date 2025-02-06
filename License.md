@@ -27,26 +27,30 @@ SOFTWARE.
 This project uses several third-party packages. Their licenses are listed below:
 
 ### datadogpy
+
 - License: MIT
 - Copyright (c) 2015, Datadog <info@datadoghq.com>
 - [License Text](https://github.com/DataDog/datadogpy/blob/master/LICENSE)
 
 ### PyYAML
+
 - License: MIT
 - Copyright (c) 2017-2021 Ingy döt Net
 - Copyright (c) 2006-2016 Kirill Simonov
 - [License Text](https://github.com/yaml/pyyaml/blob/master/LICENSE)
 
 ### Click
+
 - License: BSD-3-Clause
 - Copyright (c) 2014 Pallets
 - [License Text](https://github.com/pallets/click/blob/main/LICENSE.rst)
 
 ### Requests
+
 - License: Apache 2.0
 - Copyright (c) 2019 Kenneth Reitz
 - [License Text](https://github.com/psf/requests/blob/main/LICENSE)
 
 ## Contributing
 
-By contributing to this project, you agree to license your contributions under the MIT License. 
+By contributing to this project, you agree to license your contributions under the MIT License.

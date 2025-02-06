@@ -26,6 +26,7 @@ datadog-dashboard-deploy --version
 ### 2. Configuration
 
 1. Set up your DataDog credentials:
+
    ```bash
    # Linux/macOS
    export DATADOG_API_KEY='your-api-key'
@@ -37,6 +38,7 @@ datadog-dashboard-deploy --version
    ```
 
 2. Create a basic dashboard configuration:
+
    ```yaml
    # config/dashboard_config.yaml
    version: "1.0"
@@ -54,6 +56,7 @@ datadog-dashboard-deploy --version
    ```
 
 3. Deploy your dashboard:
+
    ```bash
    datadog-dashboard-deploy config/dashboard_config.yaml
    ```
@@ -79,6 +82,7 @@ datadog-dashboard-deploy --help
 ### 2. Basic Configuration Examples
 
 #### System Monitoring Dashboard
+
 ```yaml
 dashboards:
   - name: "System Overview"
@@ -96,6 +100,7 @@ dashboards:
 ```
 
 #### Application Monitoring Dashboard
+
 ```yaml
 dashboards:
   - name: "Application Status"
@@ -122,6 +127,7 @@ dashboards:
    - Add `DATADOG_API_KEY` and `DATADOG_APP_KEY`
 
 3. Create a workflow file:
+
    ```yaml
    # .github/workflows/deploy.yml
    name: Deploy Dashboards
@@ -159,6 +165,7 @@ dashboards:
 ## Common Issues
 
 ### 1. Authentication Errors
+
 ```bash
 # Error: API authentication failed
 # Solution: Check your API and Application keys
@@ -167,6 +174,7 @@ export DATADOG_APP_KEY='correct-app-key'
 ```
 
 ### 2. Configuration Errors
+
 ```yaml
 # Error: Invalid widget configuration
 # Wrong:
@@ -182,6 +190,7 @@ widgets:
 ```
 
 ### 3. Permission Issues
+
 - Ensure your API key has appropriate permissions
 - Check DataDog role assignments
 - Verify organization access
@@ -191,4 +200,4 @@ widgets:
 - Check the [FAQ](FAQ) for common questions
 - Visit our [Support](Support) page
 - Join [GitHub Discussions](https://github.com/fleXRPL/datadog-dashboard-deployer/discussions)
-- Report issues on [GitHub Issues](https://github.com/fleXRPL/datadog-dashboard-deployer/issues) 
+- Report issues on [GitHub Issues](https://github.com/fleXRPL/datadog-dashboard-deployer/issues)

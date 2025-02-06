@@ -5,6 +5,7 @@ This document outlines security considerations, best practices, and guidelines f
 ## Security Policy
 
 Please refer to our [Security Policy](SECURITY.md) for information about:
+
 - Supported Versions
 - Reporting Security Vulnerabilities
 - Security Update Process
@@ -17,6 +18,7 @@ Please refer to our [Security Policy](SECURITY.md) for information about:
 1. **Environment Variables**
    - Never hardcode API keys in source code
    - Use environment variables for local development
+
    ```bash
    export DATADOG_API_KEY='your-api-key'
    export DATADOG_APP_KEY='your-application-key'
@@ -26,6 +28,7 @@ Please refer to our [Security Policy](SECURITY.md) for information about:
    - Store API keys as GitHub Secrets
    - Never log or expose secrets in GitHub Actions
    - Rotate keys periodically
+
    ```yaml
    env:
      DATADOG_API_KEY: ${{ secrets.DATADOG_API_KEY }}
@@ -199,4 +202,4 @@ updates:
 - [OWASP Python Security](https://owasp.org/www-project-python-security/)
 - [DataDog Security Documentation](https://docs.datadoghq.com/security/)
 - [GitHub Security Best Practices](https://docs.github.com/en/code-security)
-- [Python Security Guide](https://python-security.readthedocs.io/) 
+- [Python Security Guide](https://python-security.readthedocs.io/)

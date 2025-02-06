@@ -30,18 +30,21 @@ pip install -e .
 ## Development Setup
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/fleXRPL/datadog-dashboard-deployer.git
    cd datadog-dashboard-deployer
    ```
 
 2. Create and activate a virtual environment:
+
    ```bash
    python -m venv venv
    source venv/bin/activate  # On Windows: venv\Scripts\activate
    ```
 
 3. Install development dependencies:
+
    ```bash
    pip install -r requirements-dev.txt
    ```
@@ -49,12 +52,14 @@ pip install -e .
 ## Configuration
 
 1. Set up DataDog credentials:
+
    ```bash
    export DATADOG_API_KEY='your-api-key'
    export DATADOG_APP_KEY='your-application-key'
    ```
 
 2. Create a basic configuration file:
+
    ```yaml
    # config/dashboard_config.yaml
    dashboards:
@@ -77,6 +82,7 @@ pip install -e .
      - `DATADOG_APP_KEY`
 
 2. Create the workflow file:
+
    ```yaml
    # .github/workflows/deploy.yml
    name: Deploy Dashboards
@@ -108,11 +114,13 @@ pip install -e .
 ## Verification
 
 1. Verify installation:
+
    ```bash
    python -c "import datadog_dashboard_deployer; print(datadog_dashboard_deployer.__version__)"
    ```
 
 2. Test configuration:
+
    ```bash
    datadog-dashboard-deploy --validate config/dashboard_config.yaml
    ```
@@ -146,4 +154,4 @@ pip install -e .
 
 - Read the [Configuration Guide](Configuration-Guide) for detailed configuration options
 - Check the [Examples](Examples) for common use cases
-- Review [Security](Security) best practices 
+- Review [Security](Security) best practices

@@ -15,7 +15,9 @@ Welcome to the DataDog Dashboard Deployer support page. This document outlines t
 ### 2. Community Support
 
 #### GitHub Discussions
+
 Our primary platform for community support is [GitHub Discussions](https://github.com/fleXRPL/datadog-dashboard-deployer/discussions). Here you can:
+
 - Ask questions
 - Share ideas
 - Show off your dashboards
@@ -23,7 +25,9 @@ Our primary platform for community support is [GitHub Discussions](https://githu
 - Get help with configuration
 
 #### Issue Tracker
+
 Use our [GitHub Issues](https://github.com/fleXRPL/datadog-dashboard-deployer/issues) for:
+
 - Bug reports
 - Feature requests
 - Documentation improvements
@@ -55,6 +59,7 @@ Use our [GitHub Issues](https://github.com/fleXRPL/datadog-dashboard-deployer/is
 When creating a new issue or discussion, please include:
 
 1. **Problem Description**
+
    ```markdown
    ## Problem
    Clearly describe what you're trying to achieve and what's not working.
@@ -67,6 +72,7 @@ When creating a new issue or discussion, please include:
    ```
 
 2. **Environment Information**
+
    ```markdown
    ## Environment
    - OS: [e.g., Ubuntu 20.04]
@@ -75,6 +81,7 @@ When creating a new issue or discussion, please include:
    ```
 
 3. **Reproduction Steps**
+
    ```markdown
    ## Steps to Reproduce
    1. Step one
@@ -83,6 +90,7 @@ When creating a new issue or discussion, please include:
    ```
 
 4. **Code Examples**
+
    ```markdown
    ## Configuration
    ```yaml
@@ -92,9 +100,9 @@ When creating a new issue or discussion, please include:
    ```
 
    ## Error Message
+
    ```text
    Full error message here
-   ```
    ```
 
 ## Contributing
@@ -125,6 +133,7 @@ When creating a new issue or discussion, please include:
 ### 1. Code of Conduct
 
 We follow a [Code of Conduct](CODE_OF_CONDUCT.md) that establishes:
+
 - Expected behavior
 - Unacceptable behavior
 - Enforcement
@@ -178,7 +187,7 @@ For enterprise users, we offer:
    - Best practices
    - Implementation guidance
 
-Contact us at support@flexrpl.com for enterprise support inquiries.
+Contact us at [support@flexrpl.com](mailto:support@flexrpl.com) for enterprise support inquiries.
 
 ## Feedback
 
@@ -197,4 +206,4 @@ We value your feedback! Help us improve by:
 3. **Spreading the Word**
    - Star the repository
    - Share with others
-   - Write about your experience 
+   - Write about your experience
