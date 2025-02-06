@@ -15,16 +15,62 @@ DataDog Dashboard Deployer is a Python package that allows you to define, versio
 - **Templating Support**: Create dynamic dashboards using templating
 - **Extensible Architecture**: Easy to extend and customize
 
-## Quick Links
+## Documentation
 
-- [Getting Started](Getting-Started)
-- [Installation](Installation)
+### Getting Started
+
+- [Installation Guide](Installation)
+- [Getting Started Guide](Getting-Started)
+- [First Dashboard](First-Dashboard)
 - [Configuration Guide](Configuration-Guide)
+
+### Dashboard Examples
+
+- [Dashboard Examples](Dashboard-Examples)
+- [System Monitoring](System-Monitoring)
+- [Application Metrics](Application-Metrics)
+- [Custom Widgets](Custom-Widgets)
+
+### Advanced Topics
+
+- [Templating Guide](Templating-Guide)
+- [Best Practices](Best-Practices)
 - [Architecture](Architecture)
-- [Contributing](Contributing)
 - [Security](Security)
+
+### Reference
+
+- [CLI Reference](CLI-Reference)
+- [API Reference](API-Reference)
+- [Troubleshooting](Troubleshooting)
+
+### Project Information
+
+- [Contributing](Contributing)
 - [Support](Support)
 - [License](License)
+
+## Quick Start
+
+```bash
+# Install the package
+pip install datadog-dashboard-deployer
+
+# Set up credentials
+export DATADOG_API_KEY='your-api-key'
+export DATADOG_APP_KEY='your-app-key'
+
+# Deploy your first dashboard
+datadog-dashboard-deploy dashboard.yaml
+```
+
+For more detailed instructions, visit our [Getting Started Guide](Getting-Started).
+
+## Community and Support
+
+- [GitHub Issues](https://github.com/fleXRPL/datadog-dashboard-deployer/issues) - Bug reports and feature requests
+- [GitHub Discussions](https://github.com/fleXRPL/datadog-dashboard-deployer/discussions) - Community discussions and questions
+- [Support](Support) - Additional support resources and contact information
 
 ## Project Status
 

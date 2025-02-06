@@ -2,27 +2,38 @@
 
 ## Getting Started
 
-* [Home](Home)
-* [Getting Started Guide](Getting-Started)
-* [Installation](Installation)
+- [Home](Home)
+- [Installation](Installation)
+- [Getting Started Guide](Getting-Started)
+- [First Dashboard](First-Dashboard)
 
-## Documentation
+## User Guide
 
-* [Configuration Guide](Configuration-Guide)
-* [Architecture](Architecture)
+- [Configuration Guide](Configuration-Guide)
+- [Dashboard Examples](Dashboard-Examples)
+  - [System Monitoring](System-Monitoring)
+  - [Application Metrics](Application-Metrics)
+  - [Custom Widgets](Custom-Widgets)
+- [CLI Reference](CLI-Reference)
+- [API Reference](API-Reference)
 
-## Support & Security
+## Advanced Topics
 
-* [Support](Support)
-* [Security](Security)
+- [Templating Guide](Templating-Guide)
+- [Best Practices](Best-Practices)
+- [CI/CD Integration](CI-CD-Integration)
+- [Troubleshooting](Troubleshooting)
 
-## Legal
+## Project Info
 
-* [License](License)
+- [Architecture](Architecture)
+- [Security](Security)
+- [Support](Support)
+- [License](License)
+- [Contributing](Contributing)
 
 ## External Resources
 
-* [DataDog API Documentation](https://docs.datadoghq.com/api/)
-* [DataDog Dashboard Guide](https://docs.datadoghq.com/dashboards/guide/)
-* [DataDog Python Library](https://github.com/DataDog/datadogpy)
-* [DataDog on pypi.org](https://pypi.org/project/datadog/)
+- [DataDog API Documentation](https://docs.datadoghq.com/api/)
+- [DataDog Dashboard Guide](https://docs.datadoghq.com/dashboards/guide/)
+- [GitHub Repository](https://github.com/fleXRPL/datadog-dashboard-deployer)

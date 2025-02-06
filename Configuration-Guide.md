@@ -27,11 +27,11 @@ dashboards:
 ### 1. Global Settings
 
 ```yaml
-version: "1.0"  # Configuration version
+version: "1.0" # Configuration version
 defaults:
-  layout_type: "ordered"  # Default layout type
-  refresh_interval: 300   # Default refresh interval in seconds
-  tags:                   # Default tags for all dashboards
+  layout_type: "ordered" # Default layout type
+  refresh_interval: 300 # Default refresh interval in seconds
+  tags: # Default tags for all dashboards
     - "team:infrastructure"
     - "env:production"
 ```
@@ -40,12 +40,12 @@ defaults:
 
 ```yaml
 dashboards:
-  - name: "Dashboard Name"              # Required
+  - name: "Dashboard Name" # Required
     description: "Dashboard description" # Optional
-    layout_type: "ordered"              # Optional (defaults to global setting)
-    tags:                               # Optional
+    layout_type: "ordered" # Optional (defaults to global setting)
+    tags: # Optional
       - "team:infrastructure"
-    widgets: []                         # Required (list of widgets)
+    widgets: [] # Required (list of widgets)
 ```
 
 ### 3. Widget Types
@@ -88,7 +88,7 @@ widgets:
 ### 4. Layout Options
 
 ```yaml
-layout_type: "ordered"  # or "free"
+layout_type: "ordered" # or "free"
 layout:
   height: 800
   width: 1200

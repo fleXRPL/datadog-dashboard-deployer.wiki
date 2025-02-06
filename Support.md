@@ -38,11 +38,13 @@ Use our [GitHub Issues](https://github.com/fleXRPL/datadog-dashboard-deployer/is
 ### 1. Before Asking
 
 1. **Check the Documentation**
+
    - Review relevant documentation sections
    - Search the wiki
    - Check the FAQ
 
 2. **Search Existing Resources**
+
    - Search GitHub Issues
    - Search GitHub Discussions
    - Check closed issues
@@ -62,12 +64,15 @@ When creating a new issue or discussion, please include:
 
    ```markdown
    ## Problem
+
    Clearly describe what you're trying to achieve and what's not working.
 
    ## Expected Behavior
+
    What you expected to happen.
 
    ## Actual Behavior
+
    What actually happened.
    ```
 
@@ -75,6 +80,7 @@ When creating a new issue or discussion, please include:
 
    ```markdown
    ## Environment
+
    - OS: [e.g., Ubuntu 20.04]
    - Python Version: [e.g., 3.8.5]
    - Package Version: [e.g., 1.0.0]
@@ -84,6 +90,7 @@ When creating a new issue or discussion, please include:
 
    ```markdown
    ## Steps to Reproduce
+
    1. Step one
    2. Step two
    3. Step three
@@ -91,13 +98,15 @@ When creating a new issue or discussion, please include:
 
 4. **Code Examples**
 
-   ```markdown
+   ````markdown
    ## Configuration
+
    ```yaml
    dashboards:
      - name: "Example"
        ...
    ```
+   ````
 
    ## Error Message
 
@@ -173,11 +182,13 @@ We follow a [Code of Conduct](CODE_OF_CONDUCT.md) that establishes:
 For enterprise users, we offer:
 
 1. **Priority Support**
+
    - Dedicated response times
    - Direct communication
    - Priority bug fixes
 
 2. **Custom Development**
+
    - Feature development
    - Integration support
    - Performance optimization
@@ -194,11 +205,13 @@ Contact us at [support@flexrpl.com](mailto:support@flexrpl.com) for enterprise s
 We value your feedback! Help us improve by:
 
 1. **Participating in Discussions**
+
    - Share your use cases
    - Suggest improvements
    - Report success stories
 
 2. **Contributing to Development**
+
    - Code contributions
    - Documentation updates
    - Bug reports

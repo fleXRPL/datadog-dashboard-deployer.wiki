@@ -42,7 +42,7 @@ datadog-dashboard-deploy --version
    ```yaml
    # config/dashboard_config.yaml
    version: "1.0"
-   
+
    dashboards:
      - name: "My First Dashboard"
        description: "Basic system metrics"
@@ -123,6 +123,7 @@ dashboards:
 1. Create a GitHub repository for your dashboards
 
 2. Add DataDog credentials as secrets:
+
    - Go to repository Settings > Secrets and Variables > Actions
    - Add `DATADOG_API_KEY` and `DATADOG_APP_KEY`
 
@@ -131,12 +132,12 @@ dashboards:
    ```yaml
    # .github/workflows/deploy.yml
    name: Deploy Dashboards
-   
+
    on:
      push:
-       branches: [ main ]
+       branches: [main]
      workflow_dispatch:
-   
+
    jobs:
      deploy:
        runs-on: ubuntu-latest
@@ -145,7 +146,7 @@ dashboards:
          - name: Set up Python
            uses: actions/setup-python@v2
            with:
-             python-version: '3.x'
+             python-version: "3.x"
          - name: Install dependencies
            run: pip install datadog-dashboard-deployer
          - name: Deploy dashboards

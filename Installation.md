@@ -75,6 +75,7 @@ pip install -e .
 ## GitHub Actions Setup
 
 1. Add DataDog credentials as GitHub Secrets:
+
    - Go to your repository settings
    - Navigate to Secrets and Variables > Actions
    - Add the following secrets:
@@ -88,7 +89,7 @@ pip install -e .
    name: Deploy Dashboards
    on:
      push:
-       branches: [ main ]
+       branches: [main]
      workflow_dispatch:
 
    jobs:
@@ -99,7 +100,7 @@ pip install -e .
          - name: Set up Python
            uses: actions/setup-python@v2
            with:
-             python-version: '3.x'
+             python-version: "3.x"
          - name: Install dependencies
            run: |
              pip install datadog-dashboard-deployer
@@ -130,11 +131,13 @@ pip install -e .
 ### Common Issues
 
 1. **API Authentication Errors**
+
    - Verify API and Application keys are correct
    - Check environment variables are properly set
    - Ensure keys have proper permissions
 
 2. **Installation Errors**
+
    - Update pip: `pip install --upgrade pip`
    - Check Python version compatibility
    - Verify all dependencies are installed

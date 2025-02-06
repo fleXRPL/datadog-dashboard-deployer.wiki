@@ -74,7 +74,7 @@ graph TD
        participant Config as Config Parser
        participant Core as Core Engine
        participant DD as DataDog API
-       
+
        GH->>Config: Load YAML
        Config->>Core: Parsed Config
        Core->>DD: API Requests
@@ -92,6 +92,7 @@ graph TD
 ## Security Considerations
 
 1. **Credential Management**
+
    - API keys stored as GitHub Secrets
    - Environment variable usage
    - No hardcoded credentials
@@ -104,11 +105,13 @@ graph TD
 ## Error Handling
 
 1. **Validation Errors**
+
    - Schema validation
    - Type checking
    - Required field verification
 
 2. **API Errors**
+
    - Rate limit handling
    - Retry logic
    - Error reporting
@@ -121,11 +124,13 @@ graph TD
 ## Testing Strategy
 
 1. **Unit Tests**
+
    - Configuration parsing
    - Core logic
    - Utility functions
 
 2. **Integration Tests**
+
    - API interaction
    - End-to-end workflows
    - Error scenarios
@@ -138,11 +143,13 @@ graph TD
 ## Future Considerations
 
 1. **Scalability**
+
    - Batch processing
    - Parallel deployment
    - Rate limit optimization
 
 2. **Extensibility**
+
    - Plugin system
    - Custom widget support
    - Additional API integrations

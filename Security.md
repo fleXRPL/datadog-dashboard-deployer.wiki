@@ -16,6 +16,7 @@ Please refer to our [Security Policy](SECURITY.md) for information about:
 ### API Keys
 
 1. **Environment Variables**
+
    - Never hardcode API keys in source code
    - Use environment variables for local development
 
@@ -25,6 +26,7 @@ Please refer to our [Security Policy](SECURITY.md) for information about:
    ```
 
 2. **GitHub Secrets**
+
    - Store API keys as GitHub Secrets
    - Never log or expose secrets in GitHub Actions
    - Rotate keys periodically
