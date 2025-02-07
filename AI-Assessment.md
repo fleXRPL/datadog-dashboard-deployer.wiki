@@ -1,8 +1,8 @@
 # AI Assessment
 
-Assessing Model: GPT-4o
-Date of Review: 2025-02-07
-Authoring Model: Claude 3.5 Sonnet 20241022
+* Assessing Model: GPT-4o
+* Date of Review: 2025-02-07
+* Authoring Model: Claude 3.5 Sonnet 20241022
 
 ## Summary of Project
 
