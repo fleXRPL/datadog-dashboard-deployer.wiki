@@ -32,6 +32,10 @@
 - [License](License)
 - [Contributing](Contributing)
 
+## AI Assessment
+
+- [AI Assessment](AI-Assessment)
+
 ## External Resources
 
 - [DataDog API Documentation](https://docs.datadoghq.com/api/)

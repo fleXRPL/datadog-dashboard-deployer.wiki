@@ -50,6 +50,10 @@ DataDog Dashboard Deployer is a Python package that allows you to define, versio
 - [Support](Support)
 - [License](License)
 
+### AI Assessment
+
+- [AI Assessment](AI-Assessment)
+
 ## Quick Start
 
 ```bash
