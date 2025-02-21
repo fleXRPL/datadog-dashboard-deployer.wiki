@@ -70,16 +70,26 @@ graph TD
 
    ```mermaid
    sequenceDiagram
-       participant GH as GitHub Actions
-       participant Config as Config Parser
-       participant Core as Core Engine
-       participant DD as DataDog API
+    participant GH as GitHub Actions
+    participant Config as Config Parser
+    participant Core as Core Engine
+    participant DD as DataDog API
 
-       GH->>Config: Load YAML
-       Config->>Core: Parsed Config
-       Core->>DD: API Requests
-       DD-->>Core: Response
-       Core-->>GH: Status
+    GH->>Config: Load and validate workflow YAML file
+    note right of Config: Checks syntax and schema
+
+    alt Valid Configuration
+        Config->>Core: Pass parsed configuration data
+        note right of Core: Processes data and sends to DD
+        loop For each metric
+            Core->>DD: Send metric to DataDog API
+            DD-->>Core: API response
+        end
+        Core-->>GH: Report workflow execution status (success)
+    else Invalid Configuration
+        Config-->>GH: Report configuration error
+        note right of GH: Workflow aborted
+    end
    ```
 
 2. **Dashboard Creation/Update**
